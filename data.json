@@ -1,267 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T22:11:59.183Z",
+  "generatedAt": "2026-12-01T05:54:55.518Z",
   "terms": {
-    "summer": {
-      "rows": [
-        {
-          "id": "20222:10229",
-          "section": "10229",
-          "prefix": "ACAD",
-          "number": "419",
-          "title": "Professional Internship",
-          "enrolled": 0,
-          "capacity": 5,
-          "credits": 2
-        },
-        {
-          "id": "20222:10248",
-          "section": "10248",
-          "prefix": "ACAD",
-          "number": "590",
-          "title": "Directed Research",
-          "enrolled": 0,
-          "capacity": 20,
-          "credits": null
-        },
-        {
-          "id": "20222:10249",
-          "section": "10249",
-          "prefix": "ACAD",
-          "number": "590",
-          "title": "Directed Research",
-          "enrolled": 0,
-          "capacity": 20,
-          "credits": null
-        },
-        {
-          "id": "20222:34050",
-          "section": "34050",
-          "prefix": "IDSN",
-          "number": "428",
-          "title": "Overview of Intellectual Property Laws for       Creatives and Entrepreneurs                     ",
-          "enrolled": 25,
-          "capacity": 28,
-          "credits": 1
-        },
-        {
-          "id": "20222:34055",
-          "section": "34055",
-          "prefix": "IDSN",
-          "number": "505",
-          "title": "Intensive",
-          "enrolled": 17,
-          "capacity": 25,
-          "credits": 1
-        },
-        {
-          "id": "20222:34060",
-          "section": "34060",
-          "prefix": "IDSN",
-          "number": "510",
-          "title": "Integrative Practices Residential",
-          "enrolled": 21,
-          "capacity": 25,
-          "credits": 2
-        },
-        {
-          "id": "20222:34062",
-          "section": "34062",
-          "prefix": "IDSN",
-          "number": "515",
-          "title": "Professional Practices Residential",
-          "enrolled": 24,
-          "capacity": 24,
-          "credits": 2
-        },
-        {
-          "id": "20222:34064",
-          "section": "34064",
-          "prefix": "IDSN",
-          "number": "515",
-          "title": "Professional Practices Residential",
-          "enrolled": 25,
-          "capacity": 25,
-          "credits": 2
-        },
-        {
-          "id": "20222:34073",
-          "section": "34073",
-          "prefix": "IDSN",
-          "number": "520",
-          "title": "Design Essentials",
-          "enrolled": 8,
-          "capacity": 20,
-          "credits": 3
-        },
-        {
-          "id": "20222:34083",
-          "section": "34083",
-          "prefix": "IDSN",
-          "number": "525",
-          "title": "Business Essentials",
-          "enrolled": 16,
-          "capacity": 25,
-          "credits": 3
-        },
-        {
-          "id": "20222:34085",
-          "section": "34085",
-          "prefix": "IDSN",
-          "number": "528",
-          "title": "Using Intellectual Property Laws to Protect Your Products and Ideas                              ",
-          "enrolled": 12,
-          "capacity": 25,
-          "credits": 2
-        },
-        {
-          "id": "20222:34093",
-          "section": "34093",
-          "prefix": "IDSN",
-          "number": "530",
-          "title": "Technology Essentials",
-          "enrolled": 15,
-          "capacity": 25,
-          "credits": 3
-        },
-        {
-          "id": "20222:34103",
-          "section": "34103",
-          "prefix": "IDSN",
-          "number": "540",
-          "title": "Processes and Perspectives",
-          "enrolled": 20,
-          "capacity": 25,
-          "credits": 4
-        },
-        {
-          "id": "20222:34113",
-          "section": "34113",
-          "prefix": "IDSN",
-          "number": "545",
-          "title": "Integrative Project",
-          "enrolled": 7,
-          "capacity": 20,
-          "credits": 3
-        },
-        {
-          "id": "20222:34114",
-          "section": "34114",
-          "prefix": "IDSN",
-          "number": "545",
-          "title": "Integrative Project",
-          "enrolled": 17,
-          "capacity": 20,
-          "credits": 3
-        },
-        {
-          "id": "20222:34116",
-          "section": "34116",
-          "prefix": "IDSN",
-          "number": "546",
-          "title": "Integrative Studio",
-          "enrolled": 16,
-          "capacity": 25,
-          "credits": 2
-        },
-        {
-          "id": "20222:34123",
-          "section": "34123",
-          "prefix": "IDSN",
-          "number": "550",
-          "title": "Opportunity and Uncertainty",
-          "enrolled": 22,
-          "capacity": 25,
-          "credits": 4
-        },
-        {
-          "id": "20222:34143",
-          "section": "34143",
-          "prefix": "IDSN",
-          "number": "560",
-          "title": "Narrative and Storytelling",
-          "enrolled": 25,
-          "capacity": 25,
-          "credits": 4
-        },
-        {
-          "id": "20222:34170",
-          "section": "34170",
-          "prefix": "IDSN",
-          "number": "585",
-          "title": "Capstone",
-          "enrolled": 25,
-          "capacity": 26,
-          "credits": 3
-        },
-        {
-          "id": "20222:34181",
-          "section": "34181",
-          "prefix": "IDSN",
-          "number": "590",
-          "title": "Directed Research",
-          "enrolled": 2,
-          "capacity": 5,
-          "credits": null
-        },
-        {
-          "id": "20222:34187",
-          "section": "34187",
-          "prefix": "IDSN",
-          "number": "590",
-          "title": "Directed Research",
-          "enrolled": 1,
-          "capacity": 5,
-          "credits": null
-        },
-        {
-          "id": "20222:34191",
-          "section": "34191",
-          "prefix": "IDSN",
-          "number": "590",
-          "title": "Directed Research",
-          "enrolled": 2,
-          "capacity": 5,
-          "credits": null
-        },
-        {
-          "id": "20222:34195",
-          "section": "34195",
-          "prefix": "IDSN",
-          "number": "599",
-          "title": "Special Topics",
-          "enrolled": 25,
-          "capacity": 25,
-          "credits": 3
-        },
-        {
-          "id": "20222:34196",
-          "section": "34196",
-          "prefix": "IDSN",
-          "number": "599",
-          "title": "Special Topics",
-          "enrolled": 21,
-          "capacity": 28,
-          "credits": 3
-        }
-      ],
-      "totals": {
-        "enrollment": 346,
-        "capacity": 501,
-        "available": 155,
-        "sections": 24,
-        "sch": 908,
-        "omittedSections": 5,
-        "omittedEnrollment": 5
-      },
-      "excluded": [],
-      "code": 20222,
-      "label": "Summer 2022",
-      "url": "https://classes.usc.edu/term/20222/catalogue/school",
-      "snapshotAt": "2026-11-29T22:11:55.829Z",
-      "snapshot": "11/29/2026, 2:11:55 PM PST",
-      "error": null
-    },
     "spring": {
       "rows": [
         {
@@ -998,8 +738,268 @@
       "code": 20221,
       "label": "Spring 2022",
       "url": "https://classes.usc.edu/term/20221/catalogue/school",
-      "snapshotAt": "2026-11-29T22:11:58.437Z",
-      "snapshot": "11/29/2026, 2:11:58 PM PST",
+      "snapshotAt": "2026-12-01T05:54:48.591Z",
+      "snapshot": "11/30/2026, 9:54:48 PM PST",
+      "error": null
+    },
+    "summer": {
+      "rows": [
+        {
+          "id": "20222:10229",
+          "section": "10229",
+          "prefix": "ACAD",
+          "number": "419",
+          "title": "Professional Internship",
+          "enrolled": 0,
+          "capacity": 5,
+          "credits": 2
+        },
+        {
+          "id": "20222:10248",
+          "section": "10248",
+          "prefix": "ACAD",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 20,
+          "credits": null
+        },
+        {
+          "id": "20222:10249",
+          "section": "10249",
+          "prefix": "ACAD",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 20,
+          "credits": null
+        },
+        {
+          "id": "20222:34050",
+          "section": "34050",
+          "prefix": "IDSN",
+          "number": "428",
+          "title": "Overview of Intellectual Property Laws for       Creatives and Entrepreneurs                     ",
+          "enrolled": 25,
+          "capacity": 28,
+          "credits": 1
+        },
+        {
+          "id": "20222:34055",
+          "section": "34055",
+          "prefix": "IDSN",
+          "number": "505",
+          "title": "Intensive",
+          "enrolled": 17,
+          "capacity": 25,
+          "credits": 1
+        },
+        {
+          "id": "20222:34060",
+          "section": "34060",
+          "prefix": "IDSN",
+          "number": "510",
+          "title": "Integrative Practices Residential",
+          "enrolled": 21,
+          "capacity": 25,
+          "credits": 2
+        },
+        {
+          "id": "20222:34062",
+          "section": "34062",
+          "prefix": "IDSN",
+          "number": "515",
+          "title": "Professional Practices Residential",
+          "enrolled": 24,
+          "capacity": 24,
+          "credits": 2
+        },
+        {
+          "id": "20222:34064",
+          "section": "34064",
+          "prefix": "IDSN",
+          "number": "515",
+          "title": "Professional Practices Residential",
+          "enrolled": 25,
+          "capacity": 25,
+          "credits": 2
+        },
+        {
+          "id": "20222:34073",
+          "section": "34073",
+          "prefix": "IDSN",
+          "number": "520",
+          "title": "Design Essentials",
+          "enrolled": 8,
+          "capacity": 20,
+          "credits": 3
+        },
+        {
+          "id": "20222:34083",
+          "section": "34083",
+          "prefix": "IDSN",
+          "number": "525",
+          "title": "Business Essentials",
+          "enrolled": 16,
+          "capacity": 25,
+          "credits": 3
+        },
+        {
+          "id": "20222:34085",
+          "section": "34085",
+          "prefix": "IDSN",
+          "number": "528",
+          "title": "Using Intellectual Property Laws to Protect Your Products and Ideas                              ",
+          "enrolled": 12,
+          "capacity": 25,
+          "credits": 2
+        },
+        {
+          "id": "20222:34093",
+          "section": "34093",
+          "prefix": "IDSN",
+          "number": "530",
+          "title": "Technology Essentials",
+          "enrolled": 15,
+          "capacity": 25,
+          "credits": 3
+        },
+        {
+          "id": "20222:34103",
+          "section": "34103",
+          "prefix": "IDSN",
+          "number": "540",
+          "title": "Processes and Perspectives",
+          "enrolled": 20,
+          "capacity": 25,
+          "credits": 4
+        },
+        {
+          "id": "20222:34113",
+          "section": "34113",
+          "prefix": "IDSN",
+          "number": "545",
+          "title": "Integrative Project",
+          "enrolled": 7,
+          "capacity": 20,
+          "credits": 3
+        },
+        {
+          "id": "20222:34114",
+          "section": "34114",
+          "prefix": "IDSN",
+          "number": "545",
+          "title": "Integrative Project",
+          "enrolled": 17,
+          "capacity": 20,
+          "credits": 3
+        },
+        {
+          "id": "20222:34116",
+          "section": "34116",
+          "prefix": "IDSN",
+          "number": "546",
+          "title": "Integrative Studio",
+          "enrolled": 16,
+          "capacity": 25,
+          "credits": 2
+        },
+        {
+          "id": "20222:34123",
+          "section": "34123",
+          "prefix": "IDSN",
+          "number": "550",
+          "title": "Opportunity and Uncertainty",
+          "enrolled": 22,
+          "capacity": 25,
+          "credits": 4
+        },
+        {
+          "id": "20222:34143",
+          "section": "34143",
+          "prefix": "IDSN",
+          "number": "560",
+          "title": "Narrative and Storytelling",
+          "enrolled": 25,
+          "capacity": 25,
+          "credits": 4
+        },
+        {
+          "id": "20222:34170",
+          "section": "34170",
+          "prefix": "IDSN",
+          "number": "585",
+          "title": "Capstone",
+          "enrolled": 25,
+          "capacity": 26,
+          "credits": 3
+        },
+        {
+          "id": "20222:34181",
+          "section": "34181",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 2,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20222:34187",
+          "section": "34187",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20222:34191",
+          "section": "34191",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 2,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20222:34195",
+          "section": "34195",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 25,
+          "capacity": 25,
+          "credits": 3
+        },
+        {
+          "id": "20222:34196",
+          "section": "34196",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 21,
+          "capacity": 28,
+          "credits": 3
+        }
+      ],
+      "totals": {
+        "enrollment": 346,
+        "capacity": 501,
+        "available": 155,
+        "sections": 24,
+        "sch": 908,
+        "omittedSections": 5,
+        "omittedEnrollment": 5
+      },
+      "excluded": [],
+      "code": 20222,
+      "label": "Summer 2022",
+      "url": "https://classes.usc.edu/term/20222/catalogue/school",
+      "snapshotAt": "2026-12-01T05:54:55.395Z",
+      "snapshot": "11/30/2026, 9:54:55 PM PST",
       "error": null
     },
     "fall": {
@@ -1697,8 +1697,8 @@
       "code": 20213,
       "label": "Fall 2021",
       "url": "https://classes.usc.edu/term/20213/catalogue/school",
-      "snapshotAt": "2026-11-29T22:11:59.182Z",
-      "snapshot": "11/29/2026, 2:11:59 PM PST",
+      "snapshotAt": "2026-12-01T05:54:55.517Z",
+      "snapshot": "11/30/2026, 9:54:55 PM PST",
       "error": null
     }
   }
